@@ -3,15 +3,15 @@
   "crons": [
     {
       "path": "/api/cron/sync-fixtures",
-      "schedule": "* * * * *"
+      "schedule": "30 22 * * *"
     },
     {
       "path": "/api/cron/score-matches",
-      "schedule": "*/10 * * * *"
+      "schedule": "40 22 * * *"
     },
     {
       "path": "/api/cron/sync-competitions",
-      "schedule": "0 */6 * * *"
+      "schedule": "50 22 * * *"
     }
   ]
 }

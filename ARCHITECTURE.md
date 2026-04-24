@@ -31,8 +31,11 @@
 
 ## Scheduling
 
-- `/api/cron/sync-fixtures` every 1 minute for live fixtures, cached match events/statistics, and the homepage snapshot.
-- `/api/cron/score-matches` every 10 minutes for prediction scoring and leaderboard refresh.
+- Vercel Hobby compatible schedule:
+  - `/api/cron/sync-fixtures` daily at `22:30 UTC` (`05:30 WIB`)
+  - `/api/cron/score-matches` daily at `22:40 UTC` (`05:40 WIB`)
+  - `/api/cron/sync-competitions` daily at `22:50 UTC` (`05:50 WIB`)
+- Jika ingin live score menit-ke-menit di production, gunakan Vercel Pro atau scheduler eksternal karena Hobby hanya mengizinkan cron maksimal sekali per hari.
 
 ## Security
 
