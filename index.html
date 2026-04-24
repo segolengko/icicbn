@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nerazzurri Fan Hub</title>
+    <meta
+      name="description"
+      content="A bold Inter fan hub concept with live-score energy, discussion threads, and matchday atmosphere."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lexend:wght@500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise-layer" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="topbar-brand">
+        <a class="brand" href="#live">Fan Hub</a>
+        <nav class="topnav" aria-label="Primary">
+          <a class="is-active" href="#live">Live Scores</a>
+          <a href="#threads">News</a>
+          <a href="#threads">Transfers</a>
+          <a href="#threads">Leagues</a>
+          <a href="#threads">Community</a>
+        </nav>
+      </div>
+
+      <div class="topbar-tools">
+        <label class="search-field" aria-label="Search matches">
+          <input type="search" placeholder="Search matches..." />
+          <span class="search-mark">SR</span>
+        </label>
+        <button class="icon-button" type="button" aria-label="Notifications">NT</button>
+        <button class="icon-button" type="button" aria-label="Settings">ST</button>
+        <button class="avatar-button" type="button" aria-label="Profile">IF</button>
+      </div>
+    </header>
+
+    <div class="ticker" aria-label="Live ticker">
+      <div class="ticker-track">
+        <span>Inter 2 - 1 rivals</span>
+        <span>Lautaro double keeps the pace high</span>
+        <span>Community vote: 62% backing Inter</span>
+        <span>Watch party opens Saturday at 20:45</span>
+        <span>Curva thread now trending</span>
+        <span>Inter 2 - 1 rivals</span>
+        <span>Lautaro double keeps the pace high</span>
+        <span>Community vote: 62% backing Inter</span>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <div class="sidebar-brand-card">
+        <div class="sidebar-crest">IF</div>
+        <div>
+          <h2>Matchday</h2>
+          <p>Live stats ticker</p>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Sections">
+        <a class="sidebar-link is-active" href="#live">
+          <span class="link-mark">01</span>
+          <span>Home</span>
+        </a>
+        <a class="sidebar-link" href="#my-teams">
+          <span class="link-mark">02</span>
+          <span>My Teams</span>
+        </a>
+        <a class="sidebar-link" href="#live-panel">
+          <span class="link-mark">03</span>
+          <span>Match Center</span>
+        </a>
+        <a class="sidebar-link" href="#threads">
+          <span class="link-mark">04</span>
+          <span>Fantasy</span>
+        </a>
+        <a class="sidebar-link" href="#threads">
+          <span class="link-mark">05</span>
+          <span>Shop</span>
+        </a>
+        <a class="sidebar-link" href="#threads">
+          <span class="link-mark">06</span>
+          <span>Premium</span>
+        </a>
+      </nav>
+
+      <button class="pro-button" type="button">Go Pro</button>
+    </aside>
+
+    <main class="main-shell">
+      <div class="content-grid">
+        <section class="left-rail">
+          <article id="my-teams" class="panel reveal">
+            <div class="panel-header">
+              <span>My Teams</span>
+            </div>
+            <div class="team-stack">
+              <div class="team-row is-selected">
+                <span class="team-badge team-badge-inter">IF</span>
+                <div>
+                  <strong>Inter</strong>
+                  <p>Nerazzurri</p>
+                </div>
+              </div>
+              <div class="team-row">
+                <span class="team-badge team-badge-italy">IT</span>
+                <div>
+                  <strong>Italy NT</strong>
+                  <p>International nights</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-body">
+              <p class="kicker">Trending Hubs</p>
+              <div class="trend-list">
+                <div class="trend-pill is-live">
+                  <span>#DerbyMilano</span>
+                  <strong>Live</strong>
+                </div>
+                <div class="trend-pill">
+                  <span>#ChampionsLeague</span>
+                </div>
+                <div class="trend-pill">
+                  <span>#TransferMarket</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="feed-column">
+          <article id="live" class="hero-card reveal">
+            <div class="hero-copy">
+              <div class="hero-tags">
+                <span class="tag tag-primary">Breaking News</span>
+                <span class="tag">UCL final path</span>
+              </div>
+              <h1>Storming the San Siro: Inter's dominance continues</h1>
+              <p>
+                The Nerazzurri hold the tempo from the opening whistle, with a
+                sharper press, faster midfield release, and a crowd that turns
+                every transition into a surge of momentum.
+              </p>
+              <div class="hero-footer">
+                <span>Independent fan concept for Inter supporters</span>
+                <span>Matchnight mode active</span>
+              </div>
+            </div>
+
+            <div class="hero-side">
+              <div class="hero-mini">
+                <span class="kicker">Tonight's pulse</span>
+                <strong>1,284 fans active</strong>
+                <p>Thread traffic rises every time Inter attack down the left.</p>
+              </div>
+              <div class="hero-mini">
+                <span class="kicker">Community focus</span>
+                <strong>Midfield transition</strong>
+                <p>Supporters are breaking down shape, timing, and spacing in real time.</p>
+              </div>
+            </div>
+          </article>
+
+          <section id="threads" class="feed-header reveal">
+            <div>
+              <p class="kicker">Fan discourse</p>
+              <h2>Threads moving fastest right now</h2>
+            </div>
+            <div class="feed-actions">
+              <button class="square-button" type="button" aria-label="Filter threads">FL</button>
+              <button class="thread-button" type="button">Start Thread</button>
+            </div>
+          </section>
+
+          <article class="thread-card thread-card-blue reveal">
+            <div class="thread-avatar">NS</div>
+            <div class="thread-copy">
+              <div class="thread-meta">
+                <div>
+                  <strong>Nerazzurri_Soul</strong>
+                  <span>12m ago</span>
+                </div>
+                <div class="viewer-chip viewer-chip-hot">124 viewing now</div>
+              </div>
+              <h3>Tactical breakdown: Why our midfield transition was superior yesterday</h3>
+              <p>
+                The fastest thread on the board is focused on how Inter created
+                diagonal passing lanes and turned recoveries into immediate forward
+                pressure.
+              </p>
+              <div class="thread-stats">
+                <span>48 replies</span>
+                <span>214 likes</span>
+                <span>Share</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="thread-card thread-card-red reveal">
+            <div class="thread-avatar thread-avatar-alt">MG</div>
+            <div class="thread-copy">
+              <div class="thread-meta">
+                <div>
+                  <strong>MilanStats_Guru</strong>
+                  <span>45m ago</span>
+                </div>
+                <div class="viewer-chip">12 viewing now</div>
+              </div>
+              <h3>Is it time to bench the veteran strikers for younger talent?</h3>
+              <p>
+                Debate is split between patience and change, with most replies
+                weighing form, pressing intensity, and how much chaos the bench can add.
+              </p>
+              <div class="thread-stats">
+                <span>12 replies</span>
+                <span>32 likes</span>
+                <span>Share</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <aside class="right-rail">
+          <section id="live-panel" class="panel live-widget reveal">
+            <div class="live-head">
+              <div>
+                <p>Serie A</p>
+                <span>Gameweek 24</span>
+              </div>
+              <div class="live-status">
+                <strong id="live-minute">64'</strong>
+                <span class="status-pill">Live</span>
+              </div>
+            </div>
+
+            <div class="scoreboard">
+              <div class="club-card">
+                <span class="club-badge club-badge-home">IF</span>
+                <strong>Inter</strong>
+              </div>
+              <div class="score-block">
+                <div class="score-value">2 - 1</div>
+                <p>Aggregate 4-2</p>
+              </div>
+              <div class="club-card">
+                <span class="club-badge club-badge-away">RV</span>
+                <strong>Rivals</strong>
+              </div>
+            </div>
+
+            <div class="prediction-summary">
+              <div class="summary-head">
+                <span>Community Prediction</span>
+                <strong>7,241 votes</strong>
+              </div>
+              <div class="prediction-bar" aria-hidden="true">
+                <span class="prediction-home"></span>
+                <span class="prediction-draw"></span>
+                <span class="prediction-away"></span>
+              </div>
+              <div class="prediction-labels">
+                <span>Inter 62%</span>
+                <span>Draw 8%</span>
+                <span>Rivals 30%</span>
+              </div>
+            </div>
+
+            <form id="prediction-form" class="prediction-form">
+              <div class="prediction-form-head">
+                <span>Your Prediction</span>
+                <strong id="lock-timer">04:22 left</strong>
+              </div>
+              <div class="prediction-inputs">
+                <label>
+                  Home
+                  <input id="home-score" name="homeScore" type="number" min="0" max="9" value="0" />
+                </label>
+                <label>
+                  Away
+                  <input id="away-score" name="awayScore" type="number" min="0" max="9" value="0" />
+                </label>
+              </div>
+              <button class="action-button" type="submit">Lock Prediction</button>
+              <p id="prediction-message" class="prediction-message" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+
+          <section class="panel stat-panel reveal">
+            <div class="stat-accent"></div>
+            <div>
+              <p class="kicker">Possession</p>
+              <h3>58%</h3>
+              <p>Inter are keeping the ball in higher-value zones and forcing the chase.</p>
+            </div>
+          </section>
+
+          <section class="panel mini-panel reveal">
+            <p class="kicker">Watch Party Status</p>
+            <h3>Saturday, 20:45</h3>
+            <p>The next reminder is saved locally when you lock a score prediction.</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a class="is-active" href="#live">Feed</a>
+      <a href="#live-panel">Scores</a>
+      <a href="#threads">Social</a>
+      <a href="#my-teams">Menu</a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>

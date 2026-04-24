@@ -1,0 +1,24 @@
+{
+  "name": "nerazzurri-fan-hub",
+  "private": true,
+  "scripts": {
+    "check:env": "node scripts/check-env.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/ssr": "latest",
+    "@supabase/supabase-js": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "supabase": "^2.95.0",
+    "typescript": "latest"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "crons": [
+    {
+      "path": "/api/cron/sync-fixtures",
+      "schedule": "* * * * *"
+    },
+    {
+      "path": "/api/cron/score-matches",
+      "schedule": "*/10 * * * *"
+    },
+    {
+      "path": "/api/cron/sync-competitions",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}
